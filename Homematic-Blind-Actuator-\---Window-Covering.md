@@ -13,4 +13,4 @@ To integrate the Homematic Blind Actuators (like HM-LC-Bl1PBU-FM), the following
 The value _\<path to homematic object\>_ needs to be replaced with the actual path to the device (e.g. hm-rpc.0.NEQ0012345)
 
 For general Information about the Configuration Mask, see: TODO<br>
-For more information on the InOut Functions and Conversion Functions, see: TODO
+For more information about the Configuration, the InOut Functions and Conversion Functions, see: [Wiki](https://github.com/jensweigele/ioBroker.yahka/wiki/Configuration,-InOut-Functions-and-Conversion-Functions)
