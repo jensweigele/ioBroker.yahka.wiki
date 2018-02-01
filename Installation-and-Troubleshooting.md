@@ -10,7 +10,7 @@ If you want to be on the edge and test the latest beta, you could install the ad
 Contrary to other adapters it is not possible to install the adapter with the github url of the source code repository. <br>This is caused by the fact that the adapter is written in typescript and only the transpiled javascript should be installed to ioBroker.<br>
 Currently the only way to install the beta versions of the adapter is to use a GitHub Url of a seperate repository:<br>
 ```https://github.com/jensweigele/iobroker.yahka-dist```<br>
-(Sometimes an additional upload [f.e. iobroker upload yahka] is needed)
+(Sometimes an additional upload [f.e. iobroker upload yahka] and adapter restart is needed)
 
 _If you have suggestions to improve the installation process of the beta versions, please fill in an [Issue](https://github.com/jensweigele/iobroker.yahka/issues)_<br>
 <br>
