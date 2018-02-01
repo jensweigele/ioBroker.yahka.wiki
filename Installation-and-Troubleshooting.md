@@ -18,6 +18,10 @@ _If you have suggestions to improve the installation process of the beta version
 
 ## Troubleshooting:
 
+### Not all new features are available:
+If not all new feature are available after a yahka update, try a upload (f.e. iobrober yahka upload) and restart the adapter. 
+
+
 ### Missing Avahi daemon
 If you are having the following error in the log:<br>
 ```
@@ -39,7 +43,7 @@ use-ipv6=yes
 enable-dbus=yes
 ```
 
-## Adapter does not start
+### Adapter does not start
 If you are getting the following log output:<br>
 ```host.myhost	2017-12-08 21:13:57.138	error	startInstance yahka.0: cannot find start file!```<br>
 You installed the adapter wrongly. Please refer to the instruction above.
