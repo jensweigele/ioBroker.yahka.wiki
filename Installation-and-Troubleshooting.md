@@ -11,6 +11,7 @@ Contrary to other adapters it is not possible to install the adapter with the gi
 Currently the only way to install the beta versions of the adapter is to use a GitHub Url of a seperate repository:<br>
 ```https://github.com/jensweigele/iobroker.yahka-dist```<br>
 (Sometimes an additional upload [f.e. iobroker upload yahka] is needed)
+
 _If you have suggestions to improve the installation process of the beta versions, please fill in an [Issue](https://github.com/jensweigele/iobroker.yahka/issues)_<br>
 <br>
 
