@@ -7,12 +7,7 @@ Just hit the "+" button behind "Homekit yahka adapter" in the ioBroker Admin Pan
 
 ## Install the latest **Beta**
 If you want to be on the edge and test the latest beta, you could install the adapter via a github url.<br>
-Contrary to other adapters it is not possible to install the adapter with the github url of the source code repository. <br>This is caused by the fact that the adapter is written in typescript and only the transpiled javascript should be installed to ioBroker.<br>
-Currently the only way to install the beta versions of the adapter is to use a GitHub Url of a seperate repository:<br>
-```https://github.com/jensweigele/iobroker.yahka-dist```<br>
 (Sometimes an additional upload [f.e. iobroker upload yahka] and adapter restart is needed)
-
-_If you have suggestions to improve the installation process of the beta versions, please fill in an [Issue](https://github.com/jensweigele/iobroker.yahka/issues)_<br>
 <br>
 
 
@@ -43,8 +38,12 @@ use-ipv6=yes
 enable-dbus=yes
 ```
 
-### Adapter does not start
-If you are getting the following log output:<br>
-```host.myhost	2017-12-08 21:13:57.138	error	startInstance yahka.0: cannot find start file!```<br>
-You installed the adapter wrongly. Please refer to the instruction above.
-
+### Missing pam-devel Package
+If you are having the following error in the log:<br>
+```
+../authenticate_pam.cc:30:31: fatal error: security/pam_appl.h: Datei oder Verzeichnis nicht gefunden
+#include <security/pam_appl.h>
+```
+You have to install the pam-devel package:
+* install avahi daemon:
+```sudo apt-get install pam-devel -y```
