@@ -17,7 +17,7 @@ If you want to be on the edge and test the latest beta, you could install the ad
 If not all new feature are available after a yahka update, try a upload (f.e. iobrober yahka upload) and restart the adapter. 
 
 
-### Missing Avahi daemon
+### Missing Avahi daemon (linux)
 If you are having the following error in the log:<br>
 ```
 Error:	2016-07-26 18:57:17.989	error	at Error (native)
@@ -38,7 +38,7 @@ use-ipv6=yes
 enable-dbus=yes
 ```
 
-### Missing pam-devel Package
+### Missing pam-devel Package (linux)
 If you are having the following error in the log:<br>
 ```
 ../authenticate_pam.cc:30:31: fatal error: security/pam_appl.h: Datei oder Verzeichnis nicht gefunden
@@ -47,3 +47,14 @@ If you are having the following error in the log:<br>
 You have to install the pam-devel package:
 * install avahi daemon:
 ```sudo apt-get install pam-devel -y```
+
+### Missing bonjour (windows) 
+- Download: ```https://www.samuelattard.com/files/bonjourcore2.msi```
+- Execute: ```msiexec /i bonjourcore2.msi /qn```
+- remove: ```del bonjourcore2.msi```
+- Download: ```https://www.samuelattard.com/files/bonjoursdksetup.exe```
+- Execute: ```bonjoursdksetup.exe /quiet```
+- Remove: ```del bonjoursdksetup.exe```
+- Set: ```set BONJOUR_SDK_HOME=C:\Program Files\Bonjour SDK```
+
+And after that install yahka adapter.
