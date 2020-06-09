@@ -8,6 +8,7 @@
 [Datenpunkt / Variable (true/false) in HomeKit - Beispiel Anwesenheit](https://github.com/jensweigele/ioBroker.yahka/wiki/Datenpunkt-(true,-false)-in-HomeKit-_-Beispiel-Anwesenheit)
 <br>
 [Gerät einschalten oder ausschalten - Beispiel: Onkyo bzw. Pioneer AVR](https://github.com/jensweigele/ioBroker.yahka/wiki/Gerät-einschalten-oder-ausschalten-_-Onkyo-bzw.-Pioneer-AVR)
+[Staubsauger-Roboter als Lüfter mit Anwesenheitssensor - Beispiel: Xiaomi Mi Robot / Roborock S50](https://github.com/jensweigele/ioBroker.yahka/wiki/Staubsauger-Roboter-als-Lüfter-mit-Anwesenheitssensor---Xiaomi-Mi-Robot-oder-Roborock-S50)
 <br><br>
 [Schaltsteckdose - Devolo MT2646 / MT2792](https://github.com/jensweigele/ioBroker.yahka/wiki/Schaltsteckdose-_-Devolo-MT2646-MT2792)
 <br>
