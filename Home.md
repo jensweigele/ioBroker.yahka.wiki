@@ -8,6 +8,8 @@
 [Bewegungsmelder mit Temperatur, Helligkeit und Batterie - Beispiel Devolo MT2647](https://github.com/jensweigele/ioBroker.yahka/wiki/Bewegungsmelder-mit-Temperatur,-Helligkeit-und-Batterie-_-Devolo-MT2647)
 <br>
 [Kontaktsensor mit Temperatur, Helligkeit und Batterie - Beispiel Devolo MT2648](https://github.com/jensweigele/ioBroker.yahka/wiki/Kontaktsensor-mit-Temperatur,-Helligkeit-und-Batterie---Beispiel-Devolo-MT2648)
+[Garagentor mit zwei Geräten - Kontaktsensor und potentialfreien Kontakt](https://github.com/jensweigele/ioBroker.yahka/wiki/Garagentor-mit-zwei-Geräten-_-Kontaktsensor-und-potentialfreien-Kontakt)
+<br>
 <br>
 [Datenpunkt / Variable (true/false) in HomeKit - Beispiel Anwesenheit](https://github.com/jensweigele/ioBroker.yahka/wiki/Datenpunkt-(true,-false)-in-HomeKit-_-Beispiel-Anwesenheit)
 <br>
