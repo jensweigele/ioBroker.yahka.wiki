@@ -15,6 +15,8 @@
 <br>
 [Luftfeuchtemelder mit Temperatur und Batterie - Beispiel Devolo MT2755](https://github.com/jensweigele/ioBroker.yahka/wiki/Luftfeuchtemelder-mit-Temperatur-und-Batterie---Beispiel-Devolo-MT2755)
 <br>
+[Rollladensteuerung über Blockly Skript (HomeKit-Slider-Problem) - Beispiel Devolo MT2761](https://github.com/jensweigele/ioBroker.yahka/wiki/Rollladensteuerung---Beispiel-MT2761)
+<br>
 [Unterputz-Schalter - Beispiel Fibaro FGS 223](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzschalter---Beispiel-Fibaro-FGS-223)
 <br>
 [Unterputz-Dimmer - Beispiel Devolo MT2760](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzdimmer-Beispiel-Devolo-MT2760)
