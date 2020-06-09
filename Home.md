@@ -7,7 +7,7 @@
 <br>
 [Datenpunkt / Variable (true/false) in HomeKit - Beispiel Anwesenheit](https://github.com/jensweigele/ioBroker.yahka/wiki/Datenpunkt-(true,-false)-in-HomeKit-_-Beispiel-Anwesenheit)
 <br><br>
-[Schaltsteckdose - Devolo MT2646](https://github.com/jensweigele/ioBroker.yahka/wiki/Schaltsteckdose--_-Devolo-MT2646)
+[Schaltsteckdose - Devolo MT2646 / MT2792](https://github.com/jensweigele/ioBroker.yahka/wiki/Schaltsteckdose--_-Devolo-MT2646-MT2792)
 <br>
 [Bewegungsmelder mit Temperatur, Helligkeit und Batterie - Beispiel Devolo MT2647](https://github.com/jensweigele/ioBroker.yahka/wiki/Bewegungsmelder-mit-Temperatur,-Helligkeit-und-Batterie-_-Devolo-MT2647)
 <br>
