@@ -2,6 +2,8 @@
 [Installation and Troubleshooting](https://github.com/jensweigele/ioBroker.yahka/wiki/Installation-and-Troubleshooting)<br>
 [Configuration of Devices](https://github.com/jensweigele/ioBroker.yahka/wiki/Configuration,-InOut-Functions-and-Conversion-Functions)<br>
 
+[ioBroker.yahka auf ein anderes System umziehen](https://github.com/jensweigele/ioBroker.yahka/wiki/ioBroker.yahka-auf-ein-anderes-System-umziehen)
+
 ## Configuration examples:
 [Garagentor mit zwei Geräten - Kontaktsensor und potentialfreien Kontakt](https://github.com/jensweigele/ioBroker.yahka/wiki/Garagentor-mit-zwei-Geräten-_-Kontaktsensor-und-potentialfreien-Kontakt)
 <br>
