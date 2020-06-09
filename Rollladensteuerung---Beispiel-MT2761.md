@@ -1,6 +1,6 @@
 Ich habe hier meine Rollladensteuerung etwas **komplexer** als normal abgebildet, da es öfters zu Fehlverhalten gekommen ist. Das Problem haben nicht nur die Shutter von Devolo, auch Qubino und Fibaro sind davon betroffen - das es keinen Datenpunkt für die Richtung gibt und man eine manuelle Steuerung nur Anhand des Stromverbrauchs erkennt. 
 
-In meiner Konfiguration muss für **jeden Shutter** ein Datenpunkt (`number`) erzeugt werden und jeweils ein Blockly Skript.
+In meiner Konfiguration muss für **jeden Shutter** ein Datenpunkt (`number`) erzeugt werden und ein Blockly Skript.
 
 # ioBroker
 
