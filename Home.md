@@ -29,4 +29,8 @@
 <br>
 [Wassermelder mit Batterie - Beispiel Devolo MT2756](https://github.com/jensweigele/ioBroker.yahka/wiki/Wassermelder-mit-Batterie-_-Devolo-MT2756)
 <br><br>
+[Leuchtmittel dimmbar mit Farbtemperatur Philips Hue White LTW012](https://github.com/jensweigele/ioBroker.yahka/wiki/Leuchtmittel-dimmbar-mit-Farbtemperatur---Philips-Hue-White-LTW012)
+<br>
+[Leuchtmittel dimmbar mit Farbe _ Philips Hue Color LCT001](https://github.com/jensweigele/ioBroker.yahka/wiki/Leuchtmittel-dimmbar-mit-Farbe-_-Philips-Hue-Color-LCT001)
+<br><br>
 [Homematic Blind Actuator / Window-Covering](https://github.com/jensweigele/ioBroker.yahka/wiki/Homematic-Blind-Actuator-%5C---Window-Covering)<br>
