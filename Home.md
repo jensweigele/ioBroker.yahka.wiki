@@ -6,23 +6,25 @@
 [Garagentor mit zwei Geräten - Kontaktsensor und potentialfreien Kontakt](https://github.com/jensweigele/ioBroker.yahka/wiki/Garagentor-mit-zwei-Geräten-_-Kontaktsensor-und-potentialfreien-Kontakt)
 <br>
 [Datenpunkt / Variable (true/false) in HomeKit - Beispiel Anwesenheit](https://github.com/jensweigele/ioBroker.yahka/wiki/Datenpunkt-(true,-false)-in-HomeKit-_-Beispiel-Anwesenheit)
+<br>
+[Gerät einschalten oder ausschalten _ Onkyo bzw. Pioneer AVR](https://github.com/jensweigele/ioBroker.yahka/wiki/Gerät-einschalten-oder-ausschalten-_-Onkyo-bzw.-Pioneer-AVR)
 <br><br>
-[Schaltsteckdose - Devolo MT2646 / MT2792](https://github.com/jensweigele/ioBroker.yahka/wiki/Schaltsteckdose--_-Devolo-MT2646-MT2792)
+[Schaltsteckdose - Devolo MT2646 / MT2792](https://github.com/jensweigele/ioBroker.yahka/wiki/Schaltsteckdose-_-Devolo-MT2646-MT2792)
 <br>
 [Bewegungsmelder mit Temperatur, Helligkeit und Batterie - Beispiel Devolo MT2647](https://github.com/jensweigele/ioBroker.yahka/wiki/Bewegungsmelder-mit-Temperatur,-Helligkeit-und-Batterie-_-Devolo-MT2647)
 <br>
-[Kontaktsensor mit Temperatur, Helligkeit und Batterie - Beispiel Devolo MT2648](https://github.com/jensweigele/ioBroker.yahka/wiki/Kontaktsensor-mit-Temperatur,-Helligkeit-und-Batterie---Beispiel-Devolo-MT2648)
+[Kontaktsensor mit Temperatur, Helligkeit und Batterie - Beispiel Devolo MT2648](https://github.com/jensweigele/ioBroker.yahka/wiki/Kontaktsensor-mit-Temperatur,-Helligkeit-und-Batterie-_-Devolo-MT2648)
 <br>
-[Luftfeuchtemelder mit Temperatur und Batterie - Beispiel Devolo MT2755](https://github.com/jensweigele/ioBroker.yahka/wiki/Luftfeuchtemelder-mit-Temperatur-und-Batterie---Beispiel-Devolo-MT2755)
+[Luftfeuchtemelder mit Temperatur und Batterie - Beispiel Devolo MT2755](https://github.com/jensweigele/ioBroker.yahka/wiki/Luftfeuchtemelder-mit-Temperatur-und-Batterie-_-Devolo-MT2755)
 <br>
-[Rollladensteuerung über Blockly Skript (HomeKit-Slider-Problem) - Beispiel Devolo MT2761](https://github.com/jensweigele/ioBroker.yahka/wiki/Rollladensteuerung---Beispiel-MT2761)
+[Rollladensteuerung über Blockly Skript (HomeKit-Slider-Problem) - Beispiel Devolo MT2761](https://github.com/jensweigele/ioBroker.yahka/wiki/Rollladensteuerung-_-Devolo-MT2761)
 <br>
-[Unterputz-Schalter - Beispiel Fibaro FGS 223](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzschalter---Beispiel-Fibaro-FGS-223)
+[Unterputz-Schalter - Beispiel Fibaro FGS 223](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzschalter-_-Fibaro-FGS-223)
 <br>
-[Unterputz-Dimmer - Beispiel Devolo MT2760](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzdimmer-Beispiel-Devolo-MT2760)
+[Unterputz-Dimmer - Beispiel Devolo MT2760](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzdimmer-_-Devolo-MT2760)
 <br>
-[Rauchmelder mit Batterie - Beispiel Devolo MT2651](https://github.com/jensweigele/ioBroker.yahka/wiki/Rauchmelder-mit-Batterie---Beispiel-Devolo-MT2651)
+[Rauchmelder mit Batterie - Beispiel Devolo MT2651](https://github.com/jensweigele/ioBroker.yahka/wiki/Rauchmelder-mit-Batterie-_-Devolo-MT2651)
 <br>
-[Wassermelder mit Batterie - Beispiel Devolo MT2756](https://github.com/jensweigele/ioBroker.yahka/wiki/Wassermelder-mit-Batterie-Beispiel---Devolo-MT2756)
+[Wassermelder mit Batterie - Beispiel Devolo MT2756](https://github.com/jensweigele/ioBroker.yahka/wiki/Wassermelder-mit-Batterie-_-Devolo-MT2756)
 <br><br>
 [Homematic Blind Actuator / Window-Covering](https://github.com/jensweigele/ioBroker.yahka/wiki/Homematic-Blind-Actuator-%5C---Window-Covering)<br>
