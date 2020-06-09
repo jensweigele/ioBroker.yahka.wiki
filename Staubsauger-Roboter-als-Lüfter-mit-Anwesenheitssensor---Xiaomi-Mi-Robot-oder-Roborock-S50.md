@@ -1,10 +1,10 @@
 ![](https://nh.loggn.de/yahka-wiki/vacuum-xiaomi-03.png)
 
-Ich habe hier meine zwei Staubsauger-Roboter an HomeKit inkl. Geschwindigkeitseinstellungen über den Slider in Apple Home abgebildet. Diese sind über den Adapter [mihome-vacuum](https://github.com/iobroker-community-adapters/ioBroker.mihome-vacuum) in ioBroker zu finden.
+Ich habe hier meine zwei Staubsauger-Roboter inkl. Geschwindigkeitseinstellungen über den Slider in Apple Home abgebildet. Diese sind über den Adapter [mihome-vacuum](https://github.com/iobroker-community-adapters/ioBroker.mihome-vacuum) in ioBroker zu finden.
 
-Ein und ausschalten würden total ohne Blockly Skript funktionieren, allerdings kann man dann nicht die Geschwindigkeit in HomeKit sehen oder einstellen.
+Ein- und ausschalten würden ohne Blockly Skript funktionieren, allerdings kann man dann nicht die Geschwindigkeit in HomeKit sehen und einstellen.
 
-Im Beispiel geht es um Xiaomi Mi Robot (Generation 1) und Roborock S50 (Generation 2) mit unterschiedlichen Geschwindigkeitsmappings.
+Im Beispiel geht es um Xiaomi Mi Robot (Generation 1) und Roborock S50 (Generation 2) mit unterschiedlichen Geschwindigkeits-Mappings.
 
 In meiner Konfiguration muss für **jeden Staubsauger-Roboter** ein Datenpunkt (`number`) erzeugt werden und ein Blockly Skript.
 
