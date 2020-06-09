@@ -1,4 +1,4 @@
-![](https://nh.loggn.de/yahka-wiki/kamera-only-one-image-02.jpeg)
+![](https://nh.loggn.de/yahka-wiki/kamera-only-one-image-02-new.jpeg)
 
 Wir haben hier in Münchberg zwei Webcam-Standbilder die nur einmal in der Minute aktualisiert werden. Diese möchte ich trotzdem in HomeKit anzeigen - auch ein Live-Video beim Klick darauf soll funktionieren, welches natürlich nicht Live ist. 🤣 
 
