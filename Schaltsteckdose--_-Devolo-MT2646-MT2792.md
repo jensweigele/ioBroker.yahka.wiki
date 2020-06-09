@@ -1,4 +1,4 @@
-Im Beispiel handelte es sich um eine Devolo Schalt-/Messsteckdose (MT2646) welcher über den Z-Wave Adapter angebunden ist.
+Im Beispiel handelte es sich um eine Devolo Schalt-/Messsteckdose (MT2646) oder v2 (MT2792) welcher über den Z-Wave Adapter angebunden ist.
 
 `Service-Typ: Outlet`
 
