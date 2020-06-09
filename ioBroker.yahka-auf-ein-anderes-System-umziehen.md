@@ -1,4 +1,4 @@
-ioBroker.yahka kann problemlos auf ein anderes System umgezogen werden. Leider reicht die übliche `iobroker backup` und `iobroker restore` Funktionalität nicht. Es muss **ZUSÄTZLICH** noch der Ordner `yahka.0.hapdata` unter `/opt/iobroker/iobroker-data/` gesichert und kopiert werden - nach dem Kopieren ggf. an Zugriffsrechte auf Dateisystemebene denken.
+ioBroker.yahka kann problemlos auf ein anderes System umgezogen werden. Leider reicht die übliche `iobroker backup` und `iobroker restore` Funktionalität nicht. Es muss **ZUSÄTZLICH** noch der Ordner `yahka.X.hapdata` unter `/opt/iobroker/iobroker-data/` gesichert und kopiert werden - nach dem Kopieren ggf. an Zugriffsrechte auf Dateisystemebene denken.
 
 `chown -R iobroker:iobroker /opt/iobroker/iobroker-data/yahka.0.hapdata`
 
