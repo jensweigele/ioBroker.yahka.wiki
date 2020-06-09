@@ -1,4 +1,4 @@
-![](https://nh.loggn.de/yahka-wiki/lightbulb-philips-color-02.png)
+![](https://nh.loggn.de/yahka-wiki/lightbulb-philips-color-02-new.png)
 
 Im Beispiel handelte es sich um eine _Philips Hue White & Color Ambiance E27 LED Lampe (LCT001)_ welcher über den [ZigBee Adapter](https://github.com/ioBroker/ioBroker.zigbee) angebunden ist.
 
