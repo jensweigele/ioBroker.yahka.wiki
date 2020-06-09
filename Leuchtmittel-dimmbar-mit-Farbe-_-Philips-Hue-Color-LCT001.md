@@ -12,21 +12,21 @@ Im Beispiel handelte es sich um eine _Philips Hue White & Color Ambiance E27 LED
 ```
 Characteristic: On
 InOut: ioBroker.State
- State: zigbee.0.00178801039f2fba.state
+ State: zigbee.0.0017880100d9b0aa.state
 Conversion: passthrough
 ```
 
 ```
 Characteristic: Brightness
 InOut: ioBroker.State
- State: zigbee.0.00178801039f2fba.brightness
+ State: zigbee.0.0017880100d9b0aa.brightness
 Conversion: passthrough
 ```
 
 ```
 Characteristic: Hue
 InOut: ioBroker.State
- State: zigbee.0.00178801039f2fba.color
+ State: zigbee.0.0017880100d9b0aa.color
 Conversion: script
 ```
 
