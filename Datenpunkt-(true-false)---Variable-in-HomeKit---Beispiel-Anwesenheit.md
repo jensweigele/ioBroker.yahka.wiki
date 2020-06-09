@@ -18,5 +18,5 @@ In HomeKit dann zwei Automationen (Regeln) anlegen "Wenn die erste Person zu Hau
 
 Natürlich kann auch für jede Person, welche Zugriff auf das Apple Home hat, eine weitere Variable / ein weiteres Gerät und zwei Automationen angelegt werden.
 
-![](https://nh.loggn.de/yahka-wiki/anwesenheit-04.png)
+![](https://nh.loggn.de/yahka-wiki/anwesenheit-04-new.png)
 
