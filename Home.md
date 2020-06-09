@@ -7,7 +7,7 @@
 <br>
 [Datenpunkt / Variable (true/false) in HomeKit - Beispiel Anwesenheit](https://github.com/jensweigele/ioBroker.yahka/wiki/Datenpunkt-(true,-false)-in-HomeKit-_-Beispiel-Anwesenheit)
 <br>
-[Gerät einschalten oder ausschalten _ Onkyo bzw. Pioneer AVR](https://github.com/jensweigele/ioBroker.yahka/wiki/Gerät-einschalten-oder-ausschalten-_-Onkyo-bzw.-Pioneer-AVR)
+[Gerät einschalten oder ausschalten _ Beispiel: Onkyo bzw. Pioneer AVR](https://github.com/jensweigele/ioBroker.yahka/wiki/Gerät-einschalten-oder-ausschalten-_-Onkyo-bzw.-Pioneer-AVR)
 <br><br>
 [Schaltsteckdose - Devolo MT2646 / MT2792](https://github.com/jensweigele/ioBroker.yahka/wiki/Schaltsteckdose-_-Devolo-MT2646-MT2792)
 <br>
