@@ -20,6 +20,5 @@
 [Unterputz-Dimmer - Beispiel Devolo MT2760](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzdimmer-Beispiel-Devolo-MT2760)
 <br>
 [Rauchmelder mit Batterie - Beispiel Devolo MT2651](https://github.com/jensweigele/ioBroker.yahka/wiki/Rauchmelder-mit-Batterie---Beispiel-Devolo-MT2651)
-
 <br><br>
 [Homematic Blind Actuator / Window-Covering](https://github.com/jensweigele/ioBroker.yahka/wiki/Homematic-Blind-Actuator-%5C---Window-Covering)<br>
