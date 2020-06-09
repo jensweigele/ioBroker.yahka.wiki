@@ -11,6 +11,10 @@
 <br>
 [Garagentor mit zwei Geräten - Kontaktsensor und potentialfreien Kontakt](https://github.com/jensweigele/ioBroker.yahka/wiki/Garagentor-mit-zwei-Geräten-_-Kontaktsensor-und-potentialfreien-Kontakt)
 <br>
+[Unterputz-Schalter - Beispiel Fibaro FGS 223](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzschalter---Beispiel-Fibaro-FGS-223)
+<br>
+[Unterputz-Dimmer - Beispiel Devolo MT2760](https://github.com/jensweigele/ioBroker.yahka/wiki/Unterputzdimmer-Beispiel-Devolo-MT2760)
+<br>
 [Datenpunkt / Variable (true/false) in HomeKit - Beispiel Anwesenheit](https://github.com/jensweigele/ioBroker.yahka/wiki/Datenpunkt-(true,-false)-in-HomeKit-_-Beispiel-Anwesenheit)
 <br>
 [Homematic Blind Actuator / Window-Covering](https://github.com/jensweigele/ioBroker.yahka/wiki/Homematic-Blind-Actuator-%5C---Window-Covering)<br>
