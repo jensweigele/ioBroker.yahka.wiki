@@ -30,15 +30,41 @@ Einzelbild:
 Livestream:
 ```
 [
+  "-re",
+  "-loop",
+  "1",
   "-i",
   "${source}",
-  "-t",
-  "1",
-  "-s",
-  "${width}x${height}",
+  "-threads",
+  "0",
+  "-vcodec",
+  "${codec}",
+  "-an",
+  "-pix_fmt",
+  "yuv420p",
+  "-r",
+  "${fps}",
   "-f",
-  "image2",
-  "-"
+  "rawvideo",
+  "-tune",
+  "zerolatency",
+  "-vf",
+  "scale=${width}:${height}",
+  "-b:v",
+  "${bitrate}k",
+  "-bufsize",
+  "${bitrate}k",
+  "-payload_type",
+  "99",
+  "-ssrc",
+  "1",
+  "-f",
+  "rtp",
+  "-srtp_out_suite",
+  "AES_CM_128_HMAC_SHA1_80",
+  "-srtp_out_params",
+  "${videokey}",
+  "srtp://${targetAddress}:${targetVideoPort}?rtcpport=${targetVideoPort}&localrtcpport=${targetVideoPort}&pkt_size=1378"
 ]
 ```
 
