@@ -33,9 +33,9 @@ Conversion: script
 To HomeKit:
 ```
 hex = value;
-r = hex.substring(1,3);
-g = hex.substring(3,5);
-b = hex.substring(5,7);
+r = hex.toString().substring(1,3);
+g = hex.toString().substring(3,5);
+b = hex.toString().substring(5,7);
 r = parseInt(r, 16);
 g = parseInt(g, 16);
 b = parseInt(b, 16);
