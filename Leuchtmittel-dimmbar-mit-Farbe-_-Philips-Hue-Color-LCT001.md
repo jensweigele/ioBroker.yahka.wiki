@@ -164,3 +164,5 @@ function hsvToRgb(h, s, v) {
 ```
 
 Anpassungen vornehmen, Skript speichern und starten. **FERTIG!**
+
+![](https://nh.loggn.de/yahka-wiki/lightbulb-philips-color-11-script.png)
