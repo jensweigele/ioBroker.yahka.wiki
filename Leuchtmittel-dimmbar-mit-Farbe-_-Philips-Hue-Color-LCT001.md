@@ -59,7 +59,7 @@ Conversion: passthrough
 ***
 
 
-Nun brauchen wir noch ein Skript was aus unseren Variablen "_0_userdata.0.beleuchtung.varSchlafzimmerTischlampeHue_" und "_0_userdata.0.beleuchtung.varSchlafzimmerTischlampeSaturation_" den HEX-Wert für den Zigbee-Color-Datenpunkt berechnet. ([lightbulb-philips-color-js.txt](https://nh.loggn.de/yahka-wiki/lightbulb-philips-color-js.txt))
+Nun brauchen wir noch ein Skript was aus unseren Variablen "_varSchlafzimmerTischlampeHue_" und "_varSchlafzimmerTischlampeSaturation_" den HEX-Wert für den Zigbee-Color-Datenpunkt berechnet. ([lightbulb-philips-color-js.txt](https://nh.loggn.de/yahka-wiki/lightbulb-philips-color-js.txt))
 
 In den ersten 5 Zeilen des Skripts müssen drei Datenpunkte ausgetauscht werden:
 
