@@ -3,7 +3,7 @@
 Im Beispiel handelte es sich um eine _Philips Hue White & Color Ambiance E27 LED Lampe (LCT001)_ welcher über den [ZigBee Adapter](https://github.com/ioBroker/ioBroker.zigbee) angebunden ist.
 
 ***
-🚨 Die Characteristics `Hue` **UND** `ColorTemperature` können aktuell nicht zusammen konfiguriert werden. Entweder man kann die Farbe steuern oder die Farbtemperatur, beides zusammen führt zu einem Anzeige Bug in HomeKit - die 6 gespeicherten Farben werden ständig überschrieben. [Issue #76](https://github.com/jensweigele/ioBroker.yahka/issues/76#issuecomment-640898395)
+🚨 Die Characteristics `Hue` **UND** `ColorTemperature` können aktuell nicht zusammen konfiguriert werden. Entweder man kann die Farbe steuern oder die Farbtemperatur, beides zusammen führt zu einem Anzeige Bug in HomeKit - die 6 gespeicherten Farben werden ständig überschrieben oder die Farben / Temperaturen werden nicht korrekt eingestellt. [Issue #76](https://github.com/jensweigele/ioBroker.yahka/issues/76#issuecomment-640898395)
 
 ***
 
