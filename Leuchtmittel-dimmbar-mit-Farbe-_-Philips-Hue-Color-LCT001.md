@@ -4,11 +4,13 @@ Im Beispiel handelte es sich um eine _Philips Hue White & Color Ambiance E27 LED
 
 
 ***
+***
 
 
 🚨 Die Characteristics `Hue` **UND** `ColorTemperature` können aktuell nicht zusammen konfiguriert werden. Entweder man kann die Farbe steuern oder die Farbtemperatur, beides zusammen führt zu einem Anzeige Bug in HomeKit - die 6 gespeicherten Farben werden ständig überschrieben oder die Farben / Temperaturen werden nicht korrekt eingestellt. [Issue #76](https://github.com/jensweigele/ioBroker.yahka/issues/76#issuecomment-640898395)
 
 
+***
 ***
 
 
@@ -20,6 +22,7 @@ Es müssen zwei Variablen / Objekte in ioBroker angelegt werden:
 ![](https://nh.loggn.de/yahka-wiki/lightbulb-philips-color-10-vars.png)
 
 
+***
 ***
 
 
@@ -56,6 +59,7 @@ Conversion: passthrough
 ![](https://nh.loggn.de/yahka-wiki/lightbulb-philips-color-01-new.png)
 
 
+***
 ***
 
 
