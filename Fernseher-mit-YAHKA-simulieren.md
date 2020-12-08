@@ -5,7 +5,6 @@ Mit der aktuellen [GitHub Master-Version](https://github.com/jensweigele/ioBroke
 Da ich keinen Harmony-Hub o.ä. habe, kann ich nur die Konfiguration simulieren. 😉
 
 ***
-***
 
 Im ersten Schritt muss ein neues Gerät hinzugefügt werden, ich nenne es `_TV-Bridge`
 
