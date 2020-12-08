@@ -5,6 +5,9 @@
 [ioBroker.yahka auf ein anderes System umziehen](https://github.com/jensweigele/ioBroker.yahka/wiki/ioBroker.yahka-auf-ein-anderes-System-umziehen)
 
 ## Configuration examples:
+
+[TV/Fernseher mit YAHKA simulieren - Television/TV/AppleTV](https://github.com/jensweigele/ioBroker.yahka/wiki/Fernseher-mit-YAHKA-simulieren)
+
 [Garagentor mit zwei Geräten - Kontaktsensor und potentialfreien Kontakt](https://github.com/jensweigele/ioBroker.yahka/wiki/Garagentor-mit-zwei-Geräten-_-Kontaktsensor-und-potentialfreien-Kontakt)
 <br>
 [Datenpunkt / Variable (true/false) in HomeKit - Beispiel Anwesenheit](https://github.com/jensweigele/ioBroker.yahka/wiki/Datenpunkt-(true,-false)-in-HomeKit-_-Beispiel-Anwesenheit)
